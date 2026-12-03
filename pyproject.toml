@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "How fast do prediction markets price public news? Kalshi vs Polymarket around NBA scoring plays."
 readme = "README.md"
 authors = [
-    { name = "Fernando Cortés Tejada", email = "fcortes@pucp.edu.pe" }
+    { name = "Fernando Cortés Tejada" }
 ]
 requires-python = ">=3.12"
 dependencies = [
