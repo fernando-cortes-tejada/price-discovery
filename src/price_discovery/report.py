@@ -39,11 +39,11 @@ def main(out: str = "out") -> None:
     rng = np.random.default_rng(0)
     games = r["game"].unique()
     boots = []
-    for _ in range(500):
+    for k in range(500):
         pick = rng.choice(games, size=len(games), replace=True)
         rb = pd.concat([r[r["game"] == g].assign(game=f"{g}#{i}") for i, g in enumerate(pick)])
         s, _, _ = es.summarize(rb)
-        boots.append(s["t50_s"].rename(_))
+        boots.append(s["t50_s"].rename(k))
     b = pd.concat(boots, axis=1)
     summary["t50_lo"] = b.quantile(0.05, axis=1)
     summary["t50_hi"] = b.quantile(0.95, axis=1)
