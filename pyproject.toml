@@ -3,6 +3,7 @@ name = "price-discovery"
 version = "0.1.0"
 description = "How fast do prediction markets price public news? Kalshi vs Polymarket around NBA scoring plays."
 readme = "README.md"
+license = "MIT"
 authors = [
     { name = "Fernando Cortés Tejada" }
 ]
